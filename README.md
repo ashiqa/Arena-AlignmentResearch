@@ -1,3 +1,5 @@
 # Arena-AlignmentResearch
 
-Repository initialized on the `main` branch.
+## About
+
+For more information, visit [Arena](https://learn.arena.education/).
